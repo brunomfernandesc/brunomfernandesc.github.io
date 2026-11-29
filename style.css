@@ -17,6 +17,17 @@ p {
     line-height: 1.6;
 }
 ul {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+}
+li {
+    background-color: #e0e7ff;
+    color: darkblue;
+    padding: 10px 20px;
+    border-radius: 5px;
     line-height: 1.6;
 }
 main {
